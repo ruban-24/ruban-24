@@ -1,11 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/cyber-maker-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/cyber-maker-light.png">
-  <img align="left" src="./assets/cyber-maker-light.png" width="260" alt="Pixel-art cyber maker working with a laptop and AI agent">
-</picture>
-
-<br>
-
 ### Hi, I’m Ruban.
 
 I’ve been programming since I was 12, when I was introduced to Logo. By 15, I was learning C++, and I spent much of my school years solving coding challenges, following my curiosity and learning as I went. I went on to study CS with a specialisation in AI/ML, then worked in the field with plenty of Python, ML frameworks, and models along the way.
@@ -15,8 +7,6 @@ Today, I’m a senior swe in CBA’s Applied AI team, where I was one of the fir
 Outside work, LLMs made room for something I’d wanted for years: building the apps I kept thinking about. Thousands of hours working with AI have since taught me a lot about what it can do, where it falls short, and how much judgement it takes to use it well. I’m particularly interested in how we keep developing our skills when handing over the thinking is so easy.
 
 What I love most is being able to explore and learn more of whatever catches my interest. But I’ve seen how easily the same tools can become a way to skip learning altogether, and how similar those two habits can look. I try to stay conscious of that in everything I build.
-
-<br clear="left">
 
 ## On the workbench
 
