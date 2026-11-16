@@ -10,6 +10,10 @@ What I love most is being able to explore and learn more of whatever catches my 
 
 ## On the workbench
 
+Working on more cool stuff. I’ll add it here soon.
+
+## Out in the world
+
 <a href="https://renamable.app">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/renamable-icon-dark.png">
@@ -23,11 +27,9 @@ What I love most is being able to explore and learn more of whatever catches my 
 A macOS app that converts files when you change their extension in Finder.
 Everything stays on your Mac.
 
-[Website](https://renamable.app)
+[Website](https://renamable.app) · [GitHub](https://github.com/ruban-24/renamable-releases)
 
 <br clear="right">
-
-## Out in the world
 
 <a href="https://tryfidget.app">
   <picture>
