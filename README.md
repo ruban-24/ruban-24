@@ -14,6 +14,24 @@ Working on more cool stuff. I’ll add it here soon.
 
 ## Out in the world
 
+<a href="https://orbit.ruban.sh">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ruban-24/orbit/main/docs/film-dark.webp">
+    <img src="https://raw.githubusercontent.com/ruban-24/orbit/main/docs/film-light.webp" width="100%" alt="A glowing disk of gas circles a black hole. Arcs of light bend over the top of the hole and under it.">
+  </picture>
+</a>
+
+### [Orbit](https://orbit.ruban.sh)
+
+A black hole rendered in Blender by an AI agent. I wanted to see how good agents
+have become at controlling 3D software, so I gave one my favorite shot from *Interstellar*.
+
+[Watch it with sound](https://orbit.ruban.sh) ·
+[Fall into it](https://orbit.ruban.sh/lab/) ·
+[Source](https://github.com/ruban-24/orbit)
+
+<br>
+
 <a href="https://renamable.app">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/renamable-icon-dark.png">
@@ -49,17 +67,17 @@ or whenever you want to fidget.
 
 <br clear="right">
 
-<a href="https://github.com/ruban-24/letitbrew">
-  <img align="right" src="./assets/letitbrew-icon.png" width="112" height="112" alt="Let It Brew icon">
+<a href="https://trysnoozy.app">
+  <img align="right" src="./assets/snoozy-icon.png" width="112" height="112" alt="Snoozy icon: a little robot in a striped nightcap, asleep under the stars">
 </a>
 
-### [Let It Brew](https://github.com/ruban-24/letitbrew)
+### [Snoozy](https://trysnoozy.app)
 
-I maintain Let It Brew, a macOS app that keeps your Mac awake while coding agents work, then lets it sleep when they stop.
+I maintain Snoozy, a little robot in your menu bar that keeps your Mac awake while coding agents work, then lets it sleep when they stop.
 
-[Website](https://letitbrew.app) ·
-[Download](https://github.com/ruban-24/letitbrew/releases/latest/download/LetItBrew.dmg) ·
-[Source](https://github.com/ruban-24/letitbrew)
+[Website](https://trysnoozy.app) ·
+[Download](https://github.com/ruban-24/snoozy/releases/latest/download/Snoozy.dmg) ·
+[Source](https://github.com/ruban-24/snoozy)
 
 <br clear="right">
 
