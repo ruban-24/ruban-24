@@ -15,10 +15,7 @@ Working on more cool stuff. I’ll add it here soon.
 ## Out in the world
 
 <a href="https://orbit.ruban.sh">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ruban-24/orbit/main/docs/film-dark.webp">
-    <img src="https://raw.githubusercontent.com/ruban-24/orbit/main/docs/film-light.webp" width="100%" alt="A glowing disk of gas circles a black hole. Arcs of light bend over the top of the hole and under it.">
-  </picture>
+  <img align="right" src="./assets/orbit-icon.png" width="112" height="112" alt="Orbit icon: a black hole circled by a glowing disk of gas">
 </a>
 
 ### [Orbit](https://orbit.ruban.sh)
@@ -26,11 +23,11 @@ Working on more cool stuff. I’ll add it here soon.
 A black hole rendered in Blender by an AI agent. I wanted to see how good agents
 have become at controlling 3D software, so I gave one my favorite shot from *Interstellar*.
 
-[Watch it with sound](https://orbit.ruban.sh) ·
-[Fall into it](https://orbit.ruban.sh/lab/) ·
-[Source](https://github.com/ruban-24/orbit)
+[Website](https://orbit.ruban.sh) ·
+[GitHub](https://github.com/ruban-24/orbit) ·
+[Fall into the black hole](https://orbit.ruban.sh/lab/)
 
-<br>
+<br clear="right">
 
 <a href="https://renamable.app">
   <picture>
