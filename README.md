@@ -14,6 +14,20 @@ Working on more cool stuff. I’ll add it here soon.
 
 ## Out in the world
 
+<a href="https://pov.sydney">
+  <img align="right" src="./assets/pov-sydney-icon.png" width="112" height="112" alt="pov.sydney icon: white sails on dark blue-green">
+</a>
+
+### [pov.sydney](https://pov.sydney)
+
+The most realistic 3D simulation of Sydney, starting with Bondi Beach. Walk the sand,
+surf a wave, ride a bike along Campbell Parade or stay for the sunset, free on your computer.
+More of Sydney is coming.
+
+[Website](https://pov.sydney)
+
+<br clear="right">
+
 <a href="https://orbit.ruban.sh">
   <img align="right" src="./assets/orbit-icon.png" width="112" height="112" alt="Orbit icon: a black hole circled by a glowing disk of gas">
 </a>
